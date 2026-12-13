@@ -7,12 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Google Fonts: Inter & JetBrains Mono -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300..700&display=swap"
       rel="stylesheet"
     />
     <!-- Bootstrap's CSS -->
@@ -37,6 +32,7 @@
     <link rel="stylesheet" type="text/css" href="style.css" />
     <title>Digital Resume - Eliza Pradhan</title>
   </head>
+  <!-- Added attributes in body tag using bootstrap feature to make the active link of nav bar work  -->
   <body
     data-bs-spy="scroll"
     data-bs-target="#navbarSupportedContent"
@@ -79,19 +75,6 @@
         </div>
       </div>
     </nav>
-    <!-- <header id="home" class="page-gap pt-4">
-      <div class="hero p-5 my-4 text-white rounded-3">
-        <p class="location">Edmonton, AB, Canada</p>
-        <h1 class="display-3 fw-medium">Software Developer</h1>
-        <p class="lead mb-4">
-          App developer with 7+ years shipping enterprise Android and
-          cross-platform applications for GIS surveying, disaster response, and
-          public infrastructure - now expanding into full-stack and data-driven
-          products.
-        </p>
-        <a href="#projects" class="btn btn-lg custom-btn">View My Work</a>
-      </div>
-    </header> -->
     <header id="home" class="container py-4 py-md-5">
       <div class="hero-card p-4 p-sm-5 rounded-4">
         <div class="row align-items-center g-4 g-lg-5 py-md-2">
@@ -176,13 +159,17 @@
               <!-- Slide 1 -->
               <div class="carousel-item active">
                 <div class="cert-slide-card text-center">
-                  <img
-                    src="images/ComItCertificate.png"
-                    alt="ComIT Full Stack Development (ASP.NET)"
-                    width="440"
-                    height="250"
-                    class="cert-carousel-img mx-auto"
-                  />
+                  <a
+                    href="images/ComItCertificate.png"
+                    target="_blank"
+                    class="cert-carousel-link"
+                    ><img
+                      src="images/ComItCertificate.png"
+                      alt="ComIT Full Stack Development (ASP.NET)"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                  /></a>
                   <p class="cert-carousel-caption">
                     ComIT Full Stack Development Certification (ASP.NET)
                   </p>
@@ -190,15 +177,21 @@
               </div>
 
               <!-- Slide 2 -->
-              <div class="carousel-item active">
+              <div class="carousel-item">
                 <div class="cert-slide-card text-center">
-                  <img
-                    src="images/brainStationCertificate.jpg"
-                    alt="BrainStation Software Engineering Diploma"
-                    width="440"
-                    height="250"
-                    class="cert-carousel-img mx-auto"
-                  />
+                  <a
+                    href="images/brainStationCertificate.jpg"
+                    target="_blank"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/brainStationCertificate.jpg"
+                      alt="BrainStation Software Engineering Diploma"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
                   <p class="cert-carousel-caption">
                     BrainStation Software Engineering Diploma
                   </p>
@@ -208,13 +201,19 @@
               <!-- Slide 3 -->
               <div class="carousel-item">
                 <div class="cert-slide-card text-center">
-                  <img
-                    src="images/BrainStationDataScienceCertificate.png"
-                    alt="BrainStation Data Science Certificate"
-                    width="440"
-                    height="250"
-                    class="cert-carousel-img mx-auto"
-                  />
+                  <a
+                    href="images/BrainStationDataScienceCertificate.png"
+                    target="_blank"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/BrainStationDataScienceCertificate.png"
+                      alt="BrainStation Data Science Certificate"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
                   <p class="cert-carousel-caption">
                     BrainStation Data Science Certificate
                   </p>
@@ -224,15 +223,21 @@
               <!-- Slide 4 -->
               <div class="carousel-item">
                 <div class="cert-slide-card text-center">
-                  <img
-                    src="images/IBMDataAnalystCertificatePng.png"
-                    alt="IBM Data Analyst Certificate"
-                    width="440"
-                    height="250"
-                    class="cert-carousel-img mx-auto"
-                  />
+                  <a
+                    href="images/IBMDataAnalystCertificatePng.png"
+                    target="_blank"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/IBMDataAnalystCertificatePng.png"
+                      alt="IBM Data Analyst Certificate"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
                   <p class="cert-carousel-caption">
-                    IBM Skills Network — IBM Data Analyst
+                    IBM Skills Network - IBM Data Analyst
                   </p>
                 </div>
               </div>
@@ -240,15 +245,21 @@
               <!-- Slide 5 -->
               <div class="carousel-item">
                 <div class="cert-slide-card text-center">
-                  <img
-                    src="images/NpowerCertificate-ElizaPng.png"
-                    alt="Junior Data Analyst Certificate"
-                    width="440"
-                    height="250"
-                    class="cert-carousel-img mx-auto"
-                  />
+                  <a
+                    href="images/NpowerCertificate-ElizaPng.png"
+                    target="_blank"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/NpowerCertificate-ElizaPng.png"
+                      alt="Junior Data Analyst Certificate"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
                   <p class="cert-carousel-caption">
-                    NPower Canada — Junior Data Analyst
+                    NPower Canada - Junior Data Analyst
                   </p>
                 </div>
               </div>
@@ -257,9 +268,8 @@
               <div class="carousel-item">
                 <div class="cert-slide-card text-center">
                   <a
-                    href="https://learn.microsoft.com"
+                    href="images/AI900_Certificate.png"
                     target="_blank"
-                    rel="noopener"
                     title="Verify Microsoft Azure AI-900 Credential"
                     class="cert-carousel-link"
                   >
@@ -279,9 +289,8 @@
               <div class="carousel-item">
                 <div class="cert-slide-card text-center">
                   <a
-                    href="https://cloud.google.com"
+                    href="images/GenerativeAILeadershipCertificate.png"
                     target="_blank"
-                    rel="noopener"
                     title="Verify Google Cloud Credential"
                     class="cert-carousel-link"
                   >
@@ -342,10 +351,10 @@
                 <span class="project-org">ComIT Capstone</span>
               </div>
 
-              <h3>Cricket Scoring & Org App</h3>
+              <h3>Cricket Scorer & Org App</h3>
 
               <p class="project-description">
-                Full-stack app where scores record matches ball by ball
+                Full-stack app where scorers record matches ball by ball
               </p>
 
               <ul class="project-highlights">
@@ -558,56 +567,58 @@
             </div>
           </div>
         </div>
-      </section>
-      <!-- Extra Projects -->
-      <div class="extra-projects">
-        <h3 class="extra-projects-heading">Extra Projects</h3>
-        <ol class="extra-project-list">
-          <li>
-            <strong
-              ><a
-                href="https://www.figma.com/proto/usdiM6kmW6hv5fi3FM3D9s/ShoppingAndExpenseTracker?node-id=13-115&t=lRdkUdSyLvDaPsnR-1"
+        <!-- Extra Projects -->
+        <div class="extra-projects">
+          <h3 class="extra-projects-heading">Extra Projects</h3>
+          <ol class="extra-project-list">
+            <li>
+              <strong
+                ><a
+                  href="https://www.figma.com/proto/usdiM6kmW6hv5fi3FM3D9s/ShoppingAndExpenseTracker?node-id=13-115&t=lRdkUdSyLvDaPsnR-1"
+                  target="_blank"
+                  rel="noopener"
+                  >SpendWise (Figma Prototype)</a
+                >:
+              </strong>
+              Responsive wireframe and interactive prototype for a shopping and
+              expense-tracking web app, built from
+              <a
+                href="https://www.figma.com/proto/Z4tk6yIwrUgHQaBNQwe6dL/UserPersonaAndStoryBoard?node-id=1-2&t=aPkEZfJ0VwPSYR1F-1"
                 target="_blank"
                 rel="noopener"
-                >SpendWise (Figma Prototype)</a
-              >:
-            </strong>
-            Responsive wireframe and interactive prototype for a shopping and
-            expense-tracking web app, built from
-            <a
-              href="https://www.figma.com/proto/Z4tk6yIwrUgHQaBNQwe6dL/UserPersonaAndStoryBoard?node-id=1-2&t=aPkEZfJ0VwPSYR1F-1"
-              target="_blank"
-              rel="noopener"
-              >user journey</a
-            >
-            flows in Figma during the Women in Tech (WIT) Full-Stack Development
-            program.
-          </li>
-          <li>
-            <strong>Instock:</strong> Full-stack inventory management web app
-            built during bootcamp training, featuring routing, REST API
-            integration, and database-backed stock tracking.
-            <span class="extra-stack">
-              (React, Node.js, Express, Bootstrap, SASS, Axios, React Router,
-              Knex.js, MySQL2, CORS, dotenv)
-            </span>
-          </li>
-          <li>
-            <strong>Branflix:</strong> Responsive movie streaming interface
-            built with HTML, CSS, and React for smooth content browsing.
-          </li>
-          <li>
-            <strong>Travel Site:</strong> Multi-section travel website designed
-            with HTML, CSS, and React for clean navigation across screen sizes.
-          </li>
-          <li>
-            <strong>BandSite:</strong> Website for a band presenting music
-            releases, upcoming events, and artist details using HTML and CSS.
-          </li>
-        </ol>
-      </div>
+                >user journey</a
+              >
+              flows in Figma during the Women in Tech (WIT) Full-Stack
+              Development program.
+            </li>
+            <li>
+              <strong>Instock:</strong> Full-stack inventory management web app
+              built during bootcamp training, featuring routing, REST API
+              integration, and database-backed stock tracking.
+              <span class="extra-stack">
+                (React, Node.js, Express, Bootstrap, SASS, Axios, React Router,
+                Knex.js, MySQL2, CORS, dotenv)
+              </span>
+            </li>
+            <li>
+              <strong>Branflix:</strong> Responsive movie streaming interface
+              built with HTML, CSS, and React for smooth content browsing.
+            </li>
+            <li>
+              <strong>Travel Site:</strong> Multi-section travel website
+              designed with HTML, CSS, and React for clean navigation across
+              screen sizes.
+            </li>
+            <li>
+              <strong>BandSite:</strong> Website for a band presenting music
+              releases, upcoming events, and artist details using HTML and CSS.
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section id="skills">
-        <div class="section-label">03 — SKILLS</div>
+        <div class="section-label">03 - SKILLS</div>
         <h2 class="section-title">Toolkit</h2>
 
         <div class="row g-5">
@@ -721,7 +732,7 @@
         <h2 class="section-title">Career Timeline</h2>
         <!-- Experience 1 -->
         <div class="experience-item">
-          <div class="experience-date">2017 - Present</div>
+          <div class="experience-date">2017 - 2024</div>
           <h3 class="experience-role">
             Software Developer &middot; Softwel (P) Ltd.
           </h3>
@@ -772,7 +783,7 @@
         </div>
       </section>
       <section id="contact">
-        <div class="section-label">05 — CONTACT</div>
+        <div class="section-label">05 - CONTACT</div>
         <h2 class="section-title">Get in Touch</h2>
 
         <p class="contact-subtitle">

@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap's CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons (for conceptual items like APIs, ETL, Agile) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Devicon (for tech & programming icons) -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Digital Resume - Eliza Pradhan</title>
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbarSupportedContent"
+    data-bs-offset="80"
+    tabindex="0"
+  >
+    <!-- Navbar Component -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container-fluid page-gap mt-2 mb-2">
+        <a class="navbar-brand" href="#home">ELIZA PRADHAN</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- <header id="home" class="page-gap pt-4">
+      <div class="hero p-5 my-4 text-white rounded-3">
+        <p class="location">Edmonton, AB, Canada</p>
+        <h1 class="display-3 fw-medium">Software Developer</h1>
+        <p class="lead mb-4">
+          App developer with 7+ years shipping enterprise Android and
+          cross-platform applications for GIS surveying, disaster response, and
+          public infrastructure - now expanding into full-stack and data-driven
+          products.
+        </p>
+        <a href="#projects" class="btn btn-lg custom-btn">View My Work</a>
+      </div>
+    </header> -->
+    <header id="home" class="container py-4 py-md-5">
+      <div class="hero-card p-4 p-sm-5 rounded-4">
+        <div class="row align-items-center g-4 g-lg-5 py-md-2">
+          <!-- Circular Picture - Left column -->
+          <div class="col-md-4 text-center">
+            <div class="circular-avatar-ring mx-auto">
+              <img
+                src="images/profile_pic.jpeg"
+                alt="Eliza Pradhan Profile Picture"
+                class="circular-avatar"
+                width="250"
+                height="250"
+              />
+            </div>
+          </div>
+
+          <!-- Bio - Right column -->
+          <div class="col-md-8 text-center">
+            <div
+              class="d-inline-flex align-items-center gap-2 location-badge mb-3"
+            >
+              <span class="status-dot"></span>
+              <span>Edmonton, AB, Canada</span>
+            </div>
+
+            <h1 class="hero-title text-center mb-3">Software Developer</h1>
+
+            <p class="hero-lead mx-auto mb-4">
+              Software developer with 7+ years shipping enterprise Android and
+              cross-platform applications for GIS surveying, disaster response,
+              and public infrastructure - now expanding into
+              <em class="text-white">full-stack</em> and
+              <span class="text-decoration-underline">data-driven</span>
+              products.
+            </p>
+
+            <div
+              class="d-flex flex-wrap justify-content-center align-items-center gap-3"
+            >
+              <a href="#projects" class="btn btn-gold">View My Work</a>
+              <a href="#contact" class="btn btn-outline-slate">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about">
+        <p class="section-label">01 - ABOUT</p>
+
+        <!-- Heading -->
+        <h2 class="section-title">Summary</h2>
+
+        <!-- Summary -->
+        <p class="summary-text">
+          Computer Science graduate with hands-on experience building
+          enterprise-grade Android applications for engineering and GIS use
+          cases. Comfortable moving fast across new stacks - from native
+          Java/Kotlin to Flutter, and more recently React and Python for data
+          analysis. Practiced in Agile teams, cross-functional collaboration,
+          and client-facing delivery.
+        </p>
+
+        <!-- Certifications -->
+        <div class="certifications">
+          <h5>CERTIFICATIONS</h5>
+
+          <ul>
+            <li>Full Stack Development (ASP.NET) - ComIT</li>
+            <li>Generative AI Leadership Certification - Google Cloud</li>
+            <li>Data Science Certification - BrainStation, Canada</li>
+            <li>
+              IBM Data Analyst Professional Certificate - IBM Skills Network
+            </li>
+            <li>Microsoft Azure AI-900</li>
+            <li>Junior Data Analyst - NPower Canada</li>
+          </ul>
+
+          <div id="certCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="cert-slide-card text-center">
+                  <img
+                    src="images/ComItCertificate.png"
+                    alt="ComIT Full Stack Development (ASP.NET)"
+                    width="440"
+                    height="250"
+                    class="cert-carousel-img mx-auto"
+                  />
+                  <p class="cert-carousel-caption">
+                    ComIT Full Stack Development Certification (ASP.NET)
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item active">
+                <div class="cert-slide-card text-center">
+                  <img
+                    src="images/brainStationCertificate.jpg"
+                    alt="BrainStation Software Engineering Diploma"
+                    width="440"
+                    height="250"
+                    class="cert-carousel-img mx-auto"
+                  />
+                  <p class="cert-carousel-caption">
+                    BrainStation Software Engineering Diploma
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <div class="cert-slide-card text-center">
+                  <img
+                    src="images/BrainStationDataScienceCertificate.png"
+                    alt="BrainStation Data Science Certificate"
+                    width="440"
+                    height="250"
+                    class="cert-carousel-img mx-auto"
+                  />
+                  <p class="cert-carousel-caption">
+                    BrainStation Data Science Certificate
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="carousel-item">
+                <div class="cert-slide-card text-center">
+                  <img
+                    src="images/IBMDataAnalystCertificatePng.png"
+                    alt="IBM Data Analyst Certificate"
+                    width="440"
+                    height="250"
+                    class="cert-carousel-img mx-auto"
+                  />
+                  <p class="cert-carousel-caption">
+                    IBM Skills Network — IBM Data Analyst
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="carousel-item">
+                <div class="cert-slide-card text-center">
+                  <img
+                    src="images/NpowerCertificate-ElizaPng.png"
+                    alt="Junior Data Analyst Certificate"
+                    width="440"
+                    height="250"
+                    class="cert-carousel-img mx-auto"
+                  />
+                  <p class="cert-carousel-caption">
+                    NPower Canada — Junior Data Analyst
+                  </p>
+                </div>
+              </div>
+
+              <!-- Slide 6 -->
+              <div class="carousel-item">
+                <div class="cert-slide-card text-center">
+                  <a
+                    href="https://learn.microsoft.com"
+                    target="_blank"
+                    rel="noopener"
+                    title="Verify Microsoft Azure AI-900 Credential"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/AI900_Certificate.png"
+                      alt="Microsoft Azure AI-900 Certificate"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
+                  <p class="cert-carousel-caption">Microsoft - Azure AI-900</p>
+                </div>
+              </div>
+
+              <!-- Slide 7 -->
+              <div class="carousel-item">
+                <div class="cert-slide-card text-center">
+                  <a
+                    href="https://cloud.google.com"
+                    target="_blank"
+                    rel="noopener"
+                    title="Verify Google Cloud Credential"
+                    class="cert-carousel-link"
+                  >
+                    <img
+                      src="images/GenerativeAILeadershipCertificate.png"
+                      alt="Google Cloud - Generative AI Leadership Certificate"
+                      width="440"
+                      height="250"
+                      class="cert-carousel-img mx-auto"
+                    />
+                  </a>
+                  <p class="cert-carousel-caption">
+                    Google Cloud - Generative AI Leadership
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Left & Right Controls -->
+            <button
+              class="carousel-control-prev cert-carousel-btn"
+              type="button"
+              data-bs-target="#certCarousel"
+              data-bs-slide="prev"
+              aria-label="Previous certificate"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+            </button>
+
+            <button
+              class="carousel-control-next cert-carousel-btn"
+              type="button"
+              data-bs-target="#certCarousel"
+              data-bs-slide="next"
+              aria-label="Next certificate"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <p class="section-label">02 - PROJECTS</p>
+        <h2 class="section-title">Build Log</h2>
+
+        <div class="row g-4 mt-4">
+          <!-- Cricket Scoring App -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">Cricket Scoring · 2026</span>
+                <span class="project-org">ComIT Capstone</span>
+              </div>
+
+              <h3>Cricket Scoring & Org App</h3>
+
+              <p class="project-description">
+                Full-stack app where scores record matches ball by ball
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  Cookie authentication with role claims, passwords hashed with
+                  ASP.NET Core's IPasswordHasher
+                </li>
+                <li>
+                  Bootstrap 5 for layout, Alpine.js for page behaviour, axios
+                  for background requests
+                </li>
+              </ul>
+
+              <div class="tech-tags">
+                <strong>Full-stack</strong>
+                <span>C# (AsP.NET)</span>
+                <span>Entity Framework</span>
+                <span>SQL</span>
+                <span>BootStrap</span>
+                <span>JS</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>Full-stack</strong>
+                <span>C# + Entity Framework + SQL</span>
+              </div>
+            </div>
+          </div>
+          <!-- AI-Assisted Proposal Automation -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">RFP-AI · 2024</span>
+                <span class="project-org">BrainStation Capstone</span>
+              </div>
+
+              <h3>AI-Assisted Proposal Automation</h3>
+
+              <p class="project-description">
+                Full-stack app automating RFP proposal creation, with generative
+                AI drafting proposal content.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  Cut manual proposal workload with an automated drafting
+                  pipeline
+                </li>
+                <li>Reduced prep time while improving content consistency</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>React</span>
+                <span>Express.js</span>
+                <span>Node.js</span>
+                <span>MySQL</span>
+                <span>Generative AI</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>Full-stack</strong>
+                <span>React + Express + MySQL</span>
+              </div>
+            </div>
+          </div>
+          <!-- NWASH -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">NWASH · 2017-2024</span>
+                <span class="project-org"
+                  >Softwel (P) Ltd.(Ministry of Water Supply, Nepal)</span
+                >
+              </div>
+
+              <h3>Water, Sanitation & Hygiene Data Collection</h3>
+
+              <p class="project-description">
+                Android applications for sanitation data collection across 557
+                municipalities nationwide.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Integrated REST APIs for real-time data syncing</li>
+                <li>Supported nationwide sanitation data collection</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>Kotlin</span>
+                <span>REST APIs</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>557</strong>
+                <span>municipalities covered</span>
+              </div>
+            </div>
+          </div>
+          <!-- BSMS -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">BSMS · 2018-2024</span>
+                <span class="project-org"
+                  >Softwel (P) Ltd.(Department of Roads, Nepal)</span
+                >
+              </div>
+
+              <h3>Bridge Site Monitoring System</h3>
+
+              <p class="project-description">
+                Migrated a legacy native Android app to Flutter for real-time
+                bridge monitoring.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Enabled real-time monitoring for 650+ users</li>
+                <li>Migrated the application from Java to Flutter</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>Flutter</span>
+                <span>REST APIs</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>650+</strong>
+                <span>users supported</span>
+              </div>
+            </div>
+          </div>
+          <!-- TPMA -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">TPMA · 2019</span>
+                <span class="project-org"
+                  >Softwel (P) - Ltd.(National Reconstruction Authority / World
+                  Bank)</span
+                >
+              </div>
+
+              <h3>Earthquake Housing Reconstruction Monitoring</h3>
+
+              <p class="project-description">
+                Android app for post-earthquake building surveys, supporting
+                500+ surveyors across four districts.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  Built centralized data management via API integration, cutting
+                  submission time
+                </li>
+                <li>
+                  Created training materials to standardize data entry across
+                  survey teams
+                </li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>SQLite</span>
+                <span>FTP</span>
+                <span>REST APIs</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>500+</strong>
+                <span>surveyors supported</span>
+              </div>
+            </div>
+          </div>
+          <!-- ASMS -->
+          <div class="col-12 col-lg-6">
+            <div class="project-card">
+              <div class="project-meta">
+                <span class="project-date">ASMS · 2021-2023</span>
+                <span class="project-org"
+                  >Softwel (P) Ltd.(Asian Development Bank)</span
+                >
+              </div>
+
+              <h3>Automated Safeguards Monitoring System</h3>
+
+              <p class="project-description">
+                Compliance monitoring app for environmental and construction
+                project cycles under ADB's Safeguard Policy Statement.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  Tracked compliance across multiple concurrent project
+                  lifecycles
+                </li>
+                <li>Built to ADB's formal safeguard policy requirements</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Android</span>
+                <span>Java</span>
+              </div>
+
+              <div class="project-metric">
+                <strong>ADB</strong>
+                <span>policy-compliant</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Extra Projects -->
+      <div class="extra-projects">
+        <h3 class="extra-projects-heading">Extra Projects</h3>
+        <ol class="extra-project-list">
+          <li>
+            <strong
+              ><a
+                href="https://www.figma.com/proto/usdiM6kmW6hv5fi3FM3D9s/ShoppingAndExpenseTracker?node-id=13-115&t=lRdkUdSyLvDaPsnR-1"
+                target="_blank"
+                rel="noopener"
+                >SpendWise (Figma Prototype)</a
+              >:
+            </strong>
+            Responsive wireframe and interactive prototype for a shopping and
+            expense-tracking web app, built from
+            <a
+              href="https://www.figma.com/proto/Z4tk6yIwrUgHQaBNQwe6dL/UserPersonaAndStoryBoard?node-id=1-2&t=aPkEZfJ0VwPSYR1F-1"
+              target="_blank"
+              rel="noopener"
+              >user journey</a
+            >
+            flows in Figma during the Women in Tech (WIT) Full-Stack Development
+            program.
+          </li>
+          <li>
+            <strong>Instock:</strong> Full-stack inventory management web app
+            built during bootcamp training, featuring routing, REST API
+            integration, and database-backed stock tracking.
+            <span class="extra-stack">
+              (React, Node.js, Express, Bootstrap, SASS, Axios, React Router,
+              Knex.js, MySQL2, CORS, dotenv)
+            </span>
+          </li>
+          <li>
+            <strong>Branflix:</strong> Responsive movie streaming interface
+            built with HTML, CSS, and React for smooth content browsing.
+          </li>
+          <li>
+            <strong>Travel Site:</strong> Multi-section travel website designed
+            with HTML, CSS, and React for clean navigation across screen sizes.
+          </li>
+          <li>
+            <strong>BandSite:</strong> Website for a band presenting music
+            releases, upcoming events, and artist details using HTML and CSS.
+          </li>
+        </ol>
+      </div>
+      <section id="skills">
+        <div class="section-label">03 — SKILLS</div>
+        <h2 class="section-title">Toolkit</h2>
+
+        <div class="row g-5">
+          <!-- Languages -->
+          <div class="col-md-6">
+            <h3 class="category-title">Languages</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="skill-pill">
+                <i class="devicon-java-plain colored"></i> Java
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-kotlin-plain colored"></i> Kotlin
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-python-plain colored"></i> Python
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-c-plain colored"></i> C
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-cplusplus-plain colored"></i> C++
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-javascript-plain colored"></i> JavaScript
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-php-plain colored"></i> PHP
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-html5-plain colored"></i> HTML/CSS
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-dot-net-plain colored"></i> .NET
+              </span>
+            </div>
+          </div>
+
+          <!-- Databases & Data -->
+          <div class="col-md-6">
+            <h3 class="category-title">Databases &amp; Data</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="skill-pill">
+                <i class="devicon-mysql-plain colored"></i> MySQL
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-postgresql-plain colored"></i> PostgreSQL
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-sqlite-plain colored"></i> SQLite
+              </span>
+              <span class="skill-pill">
+                <i class="bi bi-diagram-3 icon-teal"></i> ETL Pipelines
+              </span>
+            </div>
+          </div>
+
+          <!-- Frameworks & Libraries -->
+          <div class="col-md-6">
+            <h3 class="category-title">Frameworks &amp; Libraries</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="skill-pill">
+                <i class="devicon-flutter-plain colored"></i> Flutter
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-react-original colored"></i> React
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-nodejs-plain colored"></i> Node.js
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-express-original icon-white"></i> Express.js
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-knexjs-original colored"></i> Knex.js
+              </span>
+            </div>
+          </div>
+
+          <!-- Tools & Practice -->
+          <div class="col-md-6">
+            <h3 class="category-title">Tools &amp; Practice</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="skill-pill">
+                <i class="devicon-git-plain colored"></i> Git
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-androidstudio-plain colored"></i> Android
+                Studio
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-vscode-plain colored"></i> VS Code
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-figma-plain colored"></i> Figma
+              </span>
+              <span class="skill-pill">
+                <i class="bi bi-braces icon-teal"></i> REST APIs
+              </span>
+              <span class="skill-pill">
+                <i class="bi bi-check2-circle icon-teal"></i> TDD
+              </span>
+              <span class="skill-pill">
+                <i class="devicon-jira-plain colored"></i> Agile / Kanban / Jira
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="section-label">04 - EXPERIENCE</div>
+        <h2 class="section-title">Career Timeline</h2>
+        <!-- Experience 1 -->
+        <div class="experience-item">
+          <div class="experience-date">2017 - Present</div>
+          <h3 class="experience-role">
+            Software Developer &middot; Softwel (P) Ltd.
+          </h3>
+          <div class="experience-location">Kathmandu, Nepal</div>
+
+          <ul class="experience-list">
+            <li>
+              Built and maintain an enterprise GIS survey Android app used by
+              3,000+ users, covering surveys reaching over 7 million people in
+              Nepal and internationally
+            </li>
+            <li>
+              Led migration from native Java to Flutter, cutting feature update
+              time by 30%
+            </li>
+            <li>
+              Reduced support tickets 15% and improved client satisfaction 20%
+              through better documentation and reporting
+            </li>
+            <li>
+              Mentored junior developers and interns on team development
+              practices
+            </li>
+          </ul>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-item">
+          <div class="experience-date">2016</div>
+          <h3 class="experience-role">
+            Software Developer Intern &middot; Microsoft Innovation Center
+          </h3>
+          <div class="experience-location">Kathmandu, Nepal</div>
+
+          <ul class="experience-list">
+            <li>
+              Improved user retention by 25% by optimizing Android UI/UX for a
+              live-streaming app
+            </li>
+            <li>
+              Contributed to a 15% sprint velocity increase through code reviews
+              and QA testing
+            </li>
+            <li>
+              Built a KIOSK app for event registration under Scrum methodology
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="section-label">05 — CONTACT</div>
+        <h2 class="section-title">Get in Touch</h2>
+
+        <p class="contact-subtitle">
+          Open to full-stack and mobile roles, or just talking shop about GIS
+          and data-driven software.
+        </p>
+
+        <form class="contact-form" action="#" method="POST">
+          <div class="mb-3">
+            <input
+              type="text"
+              class="form-control custom-input"
+              placeholder="Name"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <input
+              type="email"
+              class="form-control custom-input"
+              placeholder="Email"
+              required
+            />
+          </div>
+
+          <div class="mb-4">
+            <textarea
+              class="form-control custom-input"
+              placeholder="Message"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-send">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div
+        class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2"
+        style="max-width: 1050px"
+      >
+        <div>&copy; 2026 Eliza Pradhan</div>
+        <div class="footer-links d-flex gap-4">
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
